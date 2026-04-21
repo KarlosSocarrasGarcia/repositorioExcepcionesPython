@@ -13,10 +13,10 @@ def validacion():
                             correointroducido = input("Introduzca su correo: ").lower().strip()
                             if correointroducido == "":
                                 raise ValueError()
-                            if correovalidado == correointroducido and "@" in correointroducido:
+                            if correovalidado == correointroducido and "@" in correointroducido and "." in correointroducido  and " " not in correointroducido:
                                 print("El correo esta registrado en el sistema")
                                 break
-                            elif "@" in correointroducido:
+                            elif "@" in correointroducido  and "." in correointroducido  and " " not in correointroducido:
                                 print("El correo no está registrado.")
                                 break
                             else:
